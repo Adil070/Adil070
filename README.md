@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Adil
+Full stack engineer with 3+ years of experience building travel booking, payment and loyalty systems.
 
-<!--
-**Adil070/Adil070** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I work on
+- Booking flows, supplier integrations and payment services
+- Reliable APIs: caching, retries, failover and idempotency
+- Admin dashboards with role-based access control
 
-Here are some ideas to get you started:
+## Tech
+**Backend:** Node.js, TypeScript, Express, Python, FastAPI, Django  
+**Frontend:** React, Next.js, Angular, Vue.js  
+**Data:** PostgreSQL, MySQL, MongoDB, Redis, Apache Solr  
+**DevOps:** Docker, Jenkins, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- [Ventrix](https://github.com/Adil070/ventrix): multi-tenant ERP with invoicing, accounting and inventory (in progress)
+- [Property Viewer](https://github.com/Adil070/Three_D): 3D property tours in the browser
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/mohammed-adil-sayyed-170653235)
